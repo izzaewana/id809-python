@@ -106,6 +106,10 @@ This repository does not include the original Arduino reference sketch. The Pyth
 * Arduino reference code
 * DFRobot ID809 fingerprint sensor
 
+## License
+
+This project is licensed under the MIT License.
+
 ## Author
 
 Izza Ewana Ayob
